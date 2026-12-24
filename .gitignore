@@ -1,0 +1,4 @@
+.env
+*.jsonl
+mensajes-*.json
+muestra-*.json
